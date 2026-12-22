@@ -1,0 +1,10 @@
+[
+  {
+    "repository": "https://github.com/RubenMoreValencia/vMAR.LSS.UDTMT",
+    "required": "vMAR.LSS.UDTMT"
+  },
+  {
+    "repository": "https://github.com/RubenMoreValencia/vMAR.ADTR",
+    "required": "vMAR.ADTR"
+  }
+]

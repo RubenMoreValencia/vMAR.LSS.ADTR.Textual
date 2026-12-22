@@ -1,0 +1,13 @@
+build*/
+.DS_Store
+.idea/
+*.o
+*.so
+*.dylib
+
+.build-python/
+__pycache__/
+*.pyc
+.providers/
+build-h12/
+release-h12/

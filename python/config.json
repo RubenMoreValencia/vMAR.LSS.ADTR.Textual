@@ -1,0 +1,5 @@
+{
+  "project": "vMAR.LSS.ADTR.Textual",
+  "module": "adtr_textual",
+  "target": "lss_atx_cli"
+}
