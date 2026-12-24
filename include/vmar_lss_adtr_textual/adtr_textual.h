@@ -23,6 +23,8 @@ lss_atx_class lss_atx_classify(const char *origin,const char *operator_name,cons
    Archive and network are owned by the result. Maximum 256 tokens. */
 lss_atx_status lss_atx_create(const char *text,const char *document_id,const lss_udtmt_unit *,lss_atx_unit **out);
 void lss_atx_free(lss_atx_unit *);
+/* Identity check for adapters consuming the original borrowed UDTMT unit. */
+int lss_atx_uses_udt(const lss_atx_unit *,const lss_udtmt_unit *);
 size_t lss_atx_transform_count(const lss_atx_unit *);
 const lss_atx_transform *lss_atx_transform_at(const lss_atx_unit *,size_t);
 size_t lss_atx_point_count(const lss_atx_unit *);

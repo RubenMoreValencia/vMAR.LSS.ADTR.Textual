@@ -1,3 +1,5 @@
+> **Continuidad H21** · Consulta [el expediente de cierre](docs/CIERRE_H21.md). H20 aprobado por el investigador. H21 pendiente de aceptación local.
+
 # vMAR.LSS.ADTR.Textual
 
 [Español](README.md) · [English](README.en.md)
@@ -42,3 +44,7 @@ Desde la raíz, ejecuta los ejemplos con PYTHONPATH=python para habilitar las im
 ## Validación y publicación
 
 Consulta RELEASE_ID.json para el estado histórico y docs/VALIDACION_PUBLICACION.md para las comprobaciones actuales. Conserva los contratos y referencias R. Publica el contenido de esta carpeta como raíz del repositorio. Los commits y la publicación corresponden al propietario.
+
+## H15 candidato
+
+La proyección opcional de alcance coordina PLN con transformaciones ADTR.Textual. Consulte [alcance H15](docs/ALCANCE_H15.md).

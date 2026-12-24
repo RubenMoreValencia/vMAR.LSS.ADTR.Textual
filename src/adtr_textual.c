@@ -239,3 +239,7 @@ const lss_atx_metrics *lss_atx_get_metrics(const lss_atx_unit *u){return u?&u->m
 const char *lss_atx_reading(const lss_atx_unit *u){return u?u->reading:NULL;}
 const vmar_adtr_archive *lss_atx_archive(const lss_atx_unit *u){return u?u->archive:NULL;}
 const vmar_adtr_relational_network *lss_atx_network(const lss_atx_unit *u){return u?u->network:NULL;}
+
+int lss_atx_uses_udt(const lss_atx_unit *atx,const lss_udtmt_unit *udt) {
+ return atx && udt && atx->udt==udt;
+}
